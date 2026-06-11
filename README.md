@@ -82,5 +82,5 @@
 
 # 👩‍💻 Author
 
-Ashwini Bhardwaj
-AI & LLM Engineer | Building Agentic Systems 🚀
+Rudra Pratap Singh
+
